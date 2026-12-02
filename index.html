@@ -3,31 +3,71 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#2060c0">
   <title>Weather Dashboard</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header>
-    <h1>Weather Dashboard</h1>
+    <h1 id="title">Weather Dashboard</h1>
     <form id="search-form">
-      <input id="city-input" type="text" placeholder="Enter city name" required>
-      <button type="submit">Search</button>
+      <input id="city-input" type="text" list="city-list" placeholder="Enter city name" autocomplete="off" required>
+      <button type="button" id="voice-btn" title="Voice">🎤</button>
+      <button type="submit" id="search-btn">Search</button>
     </form>
+    <datalist id="city-list"></datalist>
+    <div id="controls">
+      <select id="lang-select" aria-label="Language"></select>
+      <button type="button" id="unit-btn">°C → °F</button>
+      <button type="button" id="loc-btn" title="My location">📍</button>
+      <button type="button" id="dark-btn" title="Dark mode">🌙</button>
+      <button type="button" id="install-btn" class="hidden">⬇️</button>
+    </div>
   </header>
 
   <main>
     <p id="message"></p>
 
+    <section id="favs" class="hidden">
+      <h3 class="sec" id="fav-title"></h3>
+      <div id="fav-list"></div>
+    </section>
+
     <section id="current" class="card hidden">
+      <button type="button" id="fav-btn" aria-label="Favorite">☆</button>
       <h2 id="city-name"></h2>
       <p id="temp"></p>
+      <p id="feels"></p>
       <p id="humidity"></p>
       <p id="wind"></p>
+      <p id="rain"></p>
+      <p id="uv"></p>
+      <p id="sunrise"></p>
+      <p id="sunset"></p>
+      <p id="aqi"></p>
+    </section>
+
+    <section id="tips" class="card hidden">
+      <h3 id="tips-title"></h3>
+      <ul id="tips-list"></ul>
+    </section>
+
+    <section id="hourly-wrap" class="hidden">
+      <h3 class="sec" id="hourly-title"></h3>
+      <div id="hourly"></div>
     </section>
 
     <section id="forecast"></section>
+
+    <section id="chart-wrap" class="card hidden">
+      <h3 id="chart-title"></h3>
+      <canvas id="trend"></canvas>
+    </section>
   </main>
 
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4"></script>
   <script src="script.js"></script>
 </body>
 </html>
