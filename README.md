@@ -27,3 +27,5 @@ A simple web app to check the current weather and a 5-day forecast for any city.
 - °C / °F toggle
 - Weather icons
 - Save last searched city
+
+https://durgaprasad2023bs-byte.github.io/weather-dashboard/
