@@ -1,0 +1,80 @@
+* { box-sizing: border-box; }
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #eaf2fb;
+  color: #222;
+}
+
+header {
+  background: #1f5fbf;
+  color: #fff;
+  padding: 20px;
+  text-align: center;
+}
+
+#search-form {
+  margin-top: 12px;
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+}
+
+#search-form input {
+  padding: 10px;
+  width: 60%;
+  max-width: 300px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+#search-form button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  background: #ffb703;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+main {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 0 16px;
+}
+
+.card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.hidden { display: none; }
+
+#message {
+  text-align: center;
+  color: #c0392b;
+}
+
+#forecast {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.day {
+  background: #fff;
+  padding: 14px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+@media (min-width: 768px) {
+  #forecast { grid-template-columns: repeat(5, 1fr); }
+}
