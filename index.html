@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Weather Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Weather Dashboard</h1>
+    <form id="search-form">
+      <input id="city-input" type="text" placeholder="Enter city name" required>
+      <button type="submit">Search</button>
+    </form>
+  </header>
+
+  <main>
+    <p id="message"></p>
+
+    <section id="current" class="card hidden">
+      <h2 id="city-name"></h2>
+      <p id="temp"></p>
+      <p id="humidity"></p>
+      <p id="wind"></p>
+    </section>
+
+    <section id="forecast"></section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
